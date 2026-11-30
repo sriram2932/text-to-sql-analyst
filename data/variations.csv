@@ -1,0 +1,10 @@
+project_code,description,amount,status
+P01,Extra pile caps at Block 123,18500,Approved
+P01,Omit feature wall at lobby,-4200,Approved
+P01,Additional power points on level 5,6800,Pending
+P02,Change to acoustic ceiling panels,12400,Approved
+P02,Extra drainage at basement carpark,9600,Pending
+P02,Omit external signage,-3500,Rejected
+P03,Additional classroom partitions,15200,Approved
+P03,Upgrade to anti slip floor tiles,5400,Pending
+P03,Omit canopy at main entrance,-7800,Rejected

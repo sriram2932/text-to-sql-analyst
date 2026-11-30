@@ -1,0 +1,55 @@
+project_code,trade,description,unit,quantity,rate
+P01,Concrete,Grade 30 concrete in foundations,m3,120,185
+P01,Concrete,Grade 30 concrete in columns,m3,85,195
+P01,Concrete,Grade 25 concrete in slabs,m3,210,175
+P01,Concrete,Lean concrete blinding,m3,40,120
+P01,Reinforcement,High yield steel bars 10mm,kg,8500,1.85
+P01,Reinforcement,High yield steel bars 16mm,kg,12400,1.80
+P01,Reinforcement,Mild steel links,kg,3200,2.10
+P01,Formwork,Plywood formwork to columns,m2,950,38
+P01,Formwork,Plywood formwork to slabs,m2,1800,32
+P01,Formwork,Steel formwork to beams,m2,620,45
+P01,Blockwork,100mm lightweight block wall,m2,1450,58
+P01,Blockwork,200mm concrete block wall,m2,680,72
+P01,Finishes,Cement sand screed 25mm,m2,2100,18
+P01,Finishes,Ceramic floor tiles 300x300,m2,1650,65
+P01,Finishes,Emulsion paint to walls,m2,3200,9.5
+P01,Finishes,Plaster to internal walls,m2,2800,22
+P01,M&E,Copper water pipe 25mm,m,420,28
+P01,M&E,PVC drainage pipe 110mm,m,380,34
+P01,M&E,Electrical conduit 20mm,m,1500,6.5
+P01,M&E,LED downlight,nr,240,48
+P02,Concrete,Grade 30 concrete in raft foundation,m3,150,190
+P02,Concrete,Grade 25 concrete in roof slab,m3,95,180
+P02,Concrete,Grade 30 concrete in lift shaft,m3,60,200
+P02,Reinforcement,High yield steel bars 12mm,kg,9800,1.82
+P02,Reinforcement,High yield steel bars 20mm,kg,7600,1.78
+P02,Reinforcement,Steel fabric mesh A393,m2,1200,12.5
+P02,Formwork,Plywood formwork to walls,m2,1100,36
+P02,Formwork,Plywood formwork to roof slab,m2,900,33
+P02,Formwork,Steel formwork to columns,m2,480,46
+P02,Blockwork,100mm lightweight block wall,m2,980,58
+P02,Blockwork,150mm concrete block wall,m2,540,66
+P02,Finishes,Homogeneous floor tiles 600x600,m2,1250,78
+P02,Finishes,Cement sand screed 25mm,m2,1400,18
+P02,Finishes,Emulsion paint to walls,m2,2400,9.5
+P02,Finishes,Skim coat to ceilings,m2,1600,14
+P02,M&E,Copper water pipe 32mm,m,310,32
+P02,M&E,Aircon ductwork galvanised steel,m2,650,95
+P02,M&E,LED panel light 600x600,nr,180,62
+P03,Concrete,Grade 25 concrete in foundations,m3,90,175
+P03,Concrete,Grade 30 concrete in columns,m3,70,195
+P03,Concrete,Grade 25 concrete in ground floor slab,m3,160,175
+P03,Reinforcement,High yield steel bars 10mm,kg,7200,1.85
+P03,Reinforcement,High yield steel bars 16mm,kg,9100,1.80
+P03,Reinforcement,Mild steel links,kg,2600,2.10
+P03,Formwork,Plywood formwork to columns,m2,720,38
+P03,Formwork,Plywood formwork to slabs,m2,1350,32
+P03,Formwork,Steel formwork to beams,m2,410,45
+P03,Blockwork,100mm lightweight block wall,m2,1120,58
+P03,Blockwork,200mm concrete block wall,m2,420,72
+P03,Finishes,Ceramic floor tiles 300x300,m2,980,65
+P03,Finishes,Emulsion paint to walls,m2,2100,9.5
+P03,Finishes,Plaster to internal walls,m2,1900,22
+P03,M&E,PVC drainage pipe 110mm,m,290,34
+P03,M&E,LED downlight,nr,160,48
